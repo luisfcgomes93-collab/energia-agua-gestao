@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "vercel-build": "tsx src/db/ensure-schema.ts && drizzle-kit push --force && tsx src/db/seed.ts && next build",
+    "vercel-build": "node scripts/vercel-build.mjs",
     "start": "next start",
     "lint": "eslint",
     "db:push": "tsx src/db/ensure-schema.ts && drizzle-kit push --force",
